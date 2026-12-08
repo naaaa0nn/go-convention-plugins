@@ -23,9 +23,9 @@
 | `apply-crosscutting-contracts` | トランザクション、ctx の executor、翻訳、時計、ID ジェネレーター、分類の表を引く関数の契約を定める |
 | `handle-errors` | エラーを15の分類から定義し、運び、翻訳し、付け替え、応答の表と処理の表で扱う |
 | `write-logs` | ログレベルの意味と分類からの表、境界で一度だけ記録する場所、logger の注入、属性と秘匿 |
-| `apply-go-test-convention` | 一つの単位の進め方と赤の定義、テストの共通の形（テーブル駆動、id / name / description、差し替えてよい境界、Builder、実 DB）、遷移の列のステートフル PBT |
+| `apply-go-test-convention` | Go での赤と緑の観測、テストの共通の形（テーブル駆動、id / name / description、差し替えてよい境界、Builder、実 DB）、遷移の列のステートフル PBT |
 
-赤の定義と一つの単位の進め方は `apply-go-test-convention` が持ちます。どの層の単位から書くかは依頼が決めます。
+赤の定義と一つの単位の進め方は呼び手から受け取り、Go での赤と緑の観測は `apply-go-test-convention` が持ちます。どの層の単位から書くかは依頼が決めます。
 
 ## 入力
 

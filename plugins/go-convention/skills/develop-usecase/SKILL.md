@@ -7,7 +7,7 @@ description: usecase 層の一つの単位（command、単純なパターンの�
 
 処理ごとの実装パターン（戦術的 DDD の command か単純なパターンの手順か）、二つの集約を同じ時点で成立させるか、後続の処理を Outbox で分けるかは、依頼が受け取った資料と決定から読み、無ければ書かずに返す。ここが持つのは、それを Go で書く形と、usecase のテストが何を確かめるかである。**usecase は判断を持たない**ので、テストは配線と境界だけを確かめる。
 
-進め方と赤、テストの共通の形は apply-go-test-convention に、`tx.Manager`、ID ジェネレーター、`HandlingOf`、`Level` の契約は apply-crosscutting-contracts に従う。例は [例：図書館の貸出の usecase](references/example.md) にある。
+進め方は呼び手から受け取り、Go での赤の観測とテストの共通の形は apply-go-test-convention に、`tx.Manager`、ID ジェネレーター、`HandlingOf`、`Level` の契約は apply-crosscutting-contracts に従う。例は [例：図書館の貸出の usecase](references/example.md) にある。
 
 ## command の形
 

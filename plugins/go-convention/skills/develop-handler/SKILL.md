@@ -7,7 +7,7 @@ description: 入口の一つの単位（Connect-RPC の RPC、受信境界、ワ
 
 中心にあるのは二つの考えである。**値オブジェクトへの変換と判断に要る時刻の取得は、入口で一度だけ行う。** usecase は検証済みの値だけを受け取る。**入口は判断せず、記録せず、翻訳しない。** 判断は集約が、翻訳と記録は最も外の interceptor が一度だけ行う。
 
-進め方と赤、テストの共通の形は apply-go-test-convention に、表を引く関数の契約は apply-crosscutting-contracts に、応答の表は handle-errors、記録は write-logs に従う。前提は `connectrpc.com/connect` v1 である。例は [例：本を借りる RPC](references/example.md) にある。
+進め方は呼び手から受け取り、Go での赤の観測とテストの共通の形は apply-go-test-convention に、表を引く関数の契約は apply-crosscutting-contracts に、応答の表は handle-errors、記録は write-logs に従う。前提は `connectrpc.com/connect` v1 である。例は [例：本を借りる RPC](references/example.md) にある。
 
 ## 入口
 
