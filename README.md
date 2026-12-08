@@ -91,7 +91,7 @@ marketplace の取得と、インストール済みパッケージの更新は�
 
 - `go-convention`: 層ごとの5つの入口（`develop-domain-model`、`develop-repository`、`develop-query-service`、`develop-usecase`、`develop-handler`）と、層をまたぐ5つの入口（`write-go-code`、`apply-crosscutting-contracts`、`handle-errors`、`write-logs`、`apply-go-test-convention`）
 
-層の入口は、`development-convention` package の `develop-inside-out`（一つの場面の受け入れテストを先に赤で置き、内側の層から外側へゲートを通して進める）の各層を Go で書く一つの単位です。`develop-inside-out` が層の順序とゲートと赤を決め、層の入口がその層の中を「テスト → 赤 → 実装 → 緑 → 整える」で仕上げます。
+層の入口は、一つの層の一つの単位を Go で書きます。どの単位から書くか（層の順序）は依頼が決め、層の入口はその層の中を「テスト → 赤 → 実装 → 緑 → 整える」で仕上げます。赤の定義と一つの単位の進め方は `apply-go-test-convention` が持ちます。
 
 利用契約は [plugin README](plugins/go-convention/README.md) を参照してください。決定の経緯は [decisions/go-convention-plugins.jsonl](decisions/go-convention-plugins.jsonl) にあります。テストの形の実例は [tests/examples/](tests/examples/) にあり、[examples.md](plugins/go-convention/skills/apply-go-test-convention/references/examples.md) と同一のコードです。
 

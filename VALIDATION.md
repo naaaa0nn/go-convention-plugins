@@ -65,7 +65,7 @@ bash scripts/validate.sh
 `plugins/go-convention/skills/apply-go-test-convention/scripts/check-bdd-coverage.py` は、資料の一つの BDD を repository 全体でちょうど一つのテストが名乗る、という規則の構造を検査します。
 
 ```text
-基準資料: bdd-discovery-and-formulation の write-bdd の「BDDの番号は資料の中で一意か」（見出しは `### [BDD-<3桁以上の連番>] <業務結果>`、資料の種類の接頭辞を足さない）、引数で渡した資料の見出し、apply-go-test-convention の SKILL.md の「ケースの識別」の宣言と列挙の形
+基準資料: 受け取る資料の BDD の見出しの形（見出しは `### [BDD-<3桁以上の連番>] <業務結果>`、資料の種類の接頭辞を足さない）、引数で渡した資料の見出し、apply-go-test-convention の SKILL.md の「ケースの識別」の宣言と列挙の形
 入力: repository root 配下の全 *_test.go（.git と vendor を除く）と、引数の資料
 正規化: 資料の path は repository root からの相対 path にそろえる。`id:` 行は直後が `name:` のときだけケースと見なす
 合格述語: 各資料に見出しが1つ以上あり資料内で ID が重複しない。BDD の id か列挙を持つファイルは `// BDD の資料:` をちょうど1つ持ち、それが引数の資料である。その id と列挙の ID は宣言した資料にある。各資料の各 ID は、その資料を宣言したファイル全体で、id: か列挙のどちらかにちょうど1回現れる。列挙は1ファイルに1つで、最後にあり、各行に理由がある。`--stopped` の一覧の各行は `<資料の path> <BDD-ID> <理由と返し先>` で、資料は引数のどれか、ID はその資料にあり、理由が空でなく、一覧の中で重複せず、どのテストにも現れない。一覧の ID は未対応に数えず、`止めた BDD:` の行として出す
